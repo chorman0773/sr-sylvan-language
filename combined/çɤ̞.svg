@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<!-- Created using Krita: https://krita.org -->
+<svg xmlns="http://www.w3.org/2000/svg" 
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:krita="http://krita.org/namespaces/svg/krita"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    width="245.76pt"
+    height="245.76pt"
+    viewBox="0 0 245.76 245.76">
+  <defs/>
+  <path id="shape0" transform="translate(59.4208450704225, 29.7104225352113)" fill="none" stroke="#232306" stroke-width="0.852" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" d="M0 90.862L8.07662 0" sodipodi:nodetypes="cc"/><path id="shape1" transform="translate(124.033802816901, 47.3059154929577)" fill="none" stroke="#232306" stroke-width="0.852" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" d="M20.1915 0L0 91.1504" sodipodi:nodetypes="cc"/>
+  <path id="shape0" transform="translate(46.8766426118598, 12.9654881469936)" fill="none" stroke="#232306" stroke-width="1.7856" stroke-linecap="square" stroke-linejoin="bevel" d="M0.643357 215.034C-9.91665 33.5945 112.963 -32.6455 116.803 14.8745C119.363 46.5545 104.643 62.8745 72.6434 63.8345" sodipodi:nodetypes="czc"/>
+</svg>
